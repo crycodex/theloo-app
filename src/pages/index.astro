@@ -8,9 +8,42 @@ import HowItWorks from "../components/HowItWorks.astro";
 import SocialProof from "../components/SocialProof.astro";
 import FinalCta from "../components/FinalCta.astro";
 import Footer from "../components/Footer.astro";
+
+const jsonLd = [
+	{
+		"@context": "https://schema.org",
+		"@type": "WebSite",
+		name: "the loop",
+		url: "https://theloop.app/",
+		description:
+			"Practica entrevistas de trabajo en vivo por voz, sigue tu roadmap y mejora con cada loop.",
+		inLanguage: ["es", "en"],
+	},
+	{
+		"@context": "https://schema.org",
+		"@type": "SoftwareApplication",
+		name: "the loop",
+		applicationCategory: "EducationalApplication",
+		operatingSystem: "iOS, Android",
+		description:
+			"App para practicar entrevistas de trabajo con IA en vivo, roadmap personalizado y análisis de CV.",
+		offers: {
+			"@type": "Offer",
+			price: "0",
+			priceCurrency: "USD",
+		},
+	},
+	{
+		"@context": "https://schema.org",
+		"@type": "Organization",
+		name: "the loop",
+		url: "https://theloop.app/",
+		logo: "https://theloop.app/img/icon.png",
+	},
+];
 ---
 
-<Layout>
+<Layout canonicalPath="/" page="home" jsonLd={jsonLd}>
 	<Header />
 	<main>
 		<Hero />

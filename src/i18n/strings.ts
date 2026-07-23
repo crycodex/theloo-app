@@ -63,6 +63,8 @@ export const strings = {
 		"footer.privacy": "Privacidad",
 		"footer.terms": "Términos",
 		"footer.rights": "© the loop. Todos los derechos reservados.",
+		"legal.back": "Volver al inicio",
+		"legal.updated": "Última actualización:",
 	},
 	en: {
 		"meta.title": "the loop — Master the interview, land the opportunity",
@@ -126,6 +128,8 @@ export const strings = {
 		"footer.privacy": "Privacy",
 		"footer.terms": "Terms",
 		"footer.rights": "© the loop. All rights reserved.",
+		"legal.back": "Back to home",
+		"legal.updated": "Last updated:",
 	},
 } as const;
 

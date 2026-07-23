@@ -1,0 +1,261 @@
+---
+import Layout from "../layouts/Layout.astro";
+import Header from "../components/Header.astro";
+import Footer from "../components/Footer.astro";
+import LegalPage from "../components/LegalPage.astro";
+
+const titleEs = "Política de privacidad | the loop";
+const titleEn = "Privacy Policy | the loop";
+const descEs =
+	"Cómo the loop recoge, usa y protege tus datos al practicar entrevistas, subir tu CV y usar funciones de IA.";
+const descEn =
+	"How the loop collects, uses, and protects your data when you practice interviews, upload a resume, and use AI features.";
+---
+
+<Layout
+	title={titleEs}
+	description={descEs}
+	canonicalPath="/privacidad"
+	page="privacy"
+	jsonLd={{
+		"@context": "https://schema.org",
+		"@type": "WebPage",
+		name: titleEs,
+		description: descEs,
+		url: "https://theloop.app/privacidad",
+		isPartOf: { "@type": "WebSite", name: "the loop", url: "https://theloop.app/" },
+		inLanguage: ["es", "en"],
+	}}
+>
+	<Header />
+	<main>
+		<LegalPage>
+			<h1 class="headline" slot="title">
+				<span data-lang-panel="es">Política de privacidad</span>
+				<span data-lang-panel="en">Privacy Policy</span>
+			</h1>
+			<span slot="date">22 jul 2026</span>
+
+			<article class="legal-article">
+				<div data-lang-panel="es" class="reveal-block">
+					<p>
+						Esta Política de privacidad describe cómo <strong>the loop</strong> (“nosotros”)
+						trata la información personal cuando usas nuestra app móvil y este sitio web.
+					</p>
+
+					<h2>1. Quiénes somos</h2>
+					<p>
+						the loop es una aplicación para practicar y hacer seguimiento de habilidades de
+						entrevista de trabajo (iOS y Android), con sitio web informativo en
+						theloop.app.
+					</p>
+
+					<h2>2. Datos que podemos recopilar</h2>
+					<ul>
+						<li>
+							<strong>Cuenta y perfil:</strong> nombre, correo, idioma preferido y
+							configuración de preparación (por ejemplo, tipo de rol o industria).
+						</li>
+						<li>
+							<strong>Contenido que subes:</strong> CV en PDF y texto asociado al análisis.
+						</li>
+						<li>
+							<strong>Uso de la app:</strong> progreso en loops, lecciones, quizzes, rachas
+							y resultados de entrevistas simuladas (incluidos recaps).
+						</li>
+						<li>
+							<strong>Audio de entrevistas en vivo:</strong> cuando usas entrevistas por
+							voz, el audio se procesa para la conversación y la evaluación. No usamos
+							ese audio para anuncios de terceros.
+						</li>
+						<li>
+							<strong>Datos técnicos:</strong> tipo de dispositivo, sistema operativo,
+							identificadores de app, logs de diagnóstico y datos de rendimiento.
+						</li>
+					</ul>
+
+					<h2>3. Cómo usamos la información</h2>
+					<ul>
+						<li>Prestar y mejorar las funciones de práctica, roadmap, CV y recap.</li>
+						<li>Personalizar tu experiencia según tu objetivo de entrevista.</li>
+						<li>
+							Procesar audio y texto con proveedores de IA (p. ej. modelos de voz y
+							lenguaje) solo para ofrecerte el servicio.
+						</li>
+						<li>Mantener la seguridad del servicio y prevenir abuso.</li>
+						<li>Cumplir obligaciones legales cuando corresponda.</li>
+					</ul>
+
+					<h2>4. Inteligencia artificial</h2>
+					<p>
+						Algunas funciones (entrevista en vivo, feedback, análisis de CV) dependen de
+						procesamiento con IA. El contenido que envías puede transmitirse a
+						proveedores de infraestructura y modelos bajo contratos que limitan su uso al
+						servicio. Evita compartir datos sensibles innecesarios (p. ej. números de
+						documento, datos de salud).
+					</p>
+
+					<h2>5. Conservación</h2>
+					<p>
+						Conservamos tu información mientras tu cuenta esté activa o mientras sea
+						necesaria para el servicio. Puedes solicitar la eliminación de tu cuenta y
+						datos asociados; conservaremos lo mínimo exigido por ley o para resolver
+						disputas.
+					</p>
+
+					<h2>6. Compartición</h2>
+					<p>
+						No vendemos tu información personal. Podemos compartir datos con proveedores
+						que nos ayudan a operar (hosting, analytics, IA, pagos si aplica), bajo
+						obligaciones de confidencialidad, o cuando la ley lo requiera.
+					</p>
+
+					<h2>7. Tus derechos</h2>
+					<p>
+						Según tu país, puedes tener derecho a acceder, corregir, eliminar, limitar u
+						oponerte al tratamiento, y a portabilidad. Contáctanos en
+						<strong>privacy@theloop.app</strong> para ejercerlos.
+					</p>
+
+					<h2>8. Menores</h2>
+					<p>
+						the loop no está dirigido a menores de 16 años. Si crees que un menor nos ha
+						proporcionado datos, escríbenos para eliminarlos.
+					</p>
+
+					<h2>9. Cambios</h2>
+					<p>
+						Podemos actualizar esta política. Publicaremos la fecha de actualización en
+						esta página. El uso continuado tras cambios relevantes implica que has
+						revisado la versión vigente.
+					</p>
+
+					<h2>10. Contacto</h2>
+					<p>
+						Preguntas sobre privacidad: <strong>privacy@theloop.app</strong>
+					</p>
+				</div>
+
+				<div data-lang-panel="en" class="reveal-block">
+					<p>
+						This Privacy Policy explains how <strong>the loop</strong> (“we”) handles
+						personal information when you use our mobile app and this website.
+					</p>
+
+					<h2>1. Who we are</h2>
+					<p>
+						the loop is an app for practicing and tracking job interview skills (iOS and
+						Android), with an informational website at theloop.app.
+					</p>
+
+					<h2>2. Information we may collect</h2>
+					<ul>
+						<li>
+							<strong>Account and profile:</strong> name, email, preferred language, and
+							prep settings (for example role or industry focus).
+						</li>
+						<li>
+							<strong>Content you upload:</strong> PDF resumes and related text for
+							analysis.
+						</li>
+						<li>
+							<strong>App usage:</strong> loop progress, lessons, quizzes, streaks, and
+							simulated interview results (including recaps).
+						</li>
+						<li>
+							<strong>Live interview audio:</strong> when you use voice interviews, audio
+							is processed for conversation and evaluation. We do not use that audio for
+							third-party advertising.
+						</li>
+						<li>
+							<strong>Technical data:</strong> device type, OS, app identifiers,
+							diagnostic logs, and performance data.
+						</li>
+					</ul>
+
+					<h2>3. How we use information</h2>
+					<ul>
+						<li>Provide and improve practice, roadmap, resume, and recap features.</li>
+						<li>Personalize your experience based on your interview goals.</li>
+						<li>
+							Process audio and text with AI providers (e.g. speech and language models)
+							solely to deliver the service.
+						</li>
+						<li>Keep the service secure and prevent abuse.</li>
+						<li>Meet legal obligations when required.</li>
+					</ul>
+
+					<h2>4. Artificial intelligence</h2>
+					<p>
+						Some features (live interview, feedback, resume analysis) rely on AI
+						processing. Content you submit may be sent to infrastructure and model
+						providers under contracts that limit use to the service. Avoid sharing
+						unnecessary sensitive data (e.g. government IDs, health data).
+					</p>
+
+					<h2>5. Retention</h2>
+					<p>
+						We keep your information while your account is active or as needed for the
+						service. You may request account and data deletion; we retain only what the
+						law requires or what is needed to resolve disputes.
+					</p>
+
+					<h2>6. Sharing</h2>
+					<p>
+						We do not sell your personal information. We may share data with vendors who
+						help us operate (hosting, analytics, AI, payments if applicable) under
+						confidentiality obligations, or when required by law.
+					</p>
+
+					<h2>7. Your rights</h2>
+					<p>
+						Depending on your country, you may have rights to access, correct, delete,
+						restrict, or object to processing, and to data portability. Contact
+						<strong>privacy@theloop.app</strong> to exercise them.
+					</p>
+
+					<h2>8. Children</h2>
+					<p>
+						the loop is not directed to children under 16. If you believe a child has
+						provided data, contact us to remove it.
+					</p>
+
+					<h2>9. Changes</h2>
+					<p>
+						We may update this policy. We will post the update date on this page.
+						Continued use after material changes means you have reviewed the current
+						version.
+					</p>
+
+					<h2>10. Contact</h2>
+					<p>
+						Privacy questions: <strong>privacy@theloop.app</strong>
+					</p>
+				</div>
+			</article>
+		</LegalPage>
+	</main>
+	<Footer />
+</Layout>
+
+<script is:inline>
+	(function () {
+		var map = {
+			es: {
+				title: "Política de privacidad | the loop",
+				desc: "Cómo the loop recoge, usa y protege tus datos al practicar entrevistas, subir tu CV y usar funciones de IA.",
+			},
+			en: {
+				title: "Privacy Policy | the loop",
+				desc: "How the loop collects, uses, and protects your data when you practice interviews, upload a resume, and use AI features.",
+			},
+		};
+		document.addEventListener("theloop:lang", function (e) {
+			var lang = e.detail && e.detail.lang;
+			if (!map[lang]) return;
+			document.title = map[lang].title;
+			var meta = document.querySelector('meta[name="description"]');
+			if (meta) meta.setAttribute("content", map[lang].desc);
+		});
+	})();
+</script>

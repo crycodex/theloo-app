@@ -88,7 +88,6 @@
 		height: 100%;
 		object-fit: cover;
 		mix-blend-mode: var(--mark-blend);
-		animation: breathe 5.5s ease-in-out infinite;
 		will-change: transform, opacity;
 	}
 
@@ -144,24 +143,6 @@
 
 		.hero-tagline {
 			max-width: 22ch;
-		}
-	}
-
-	@keyframes breathe {
-		0%,
-		100% {
-			transform: scale(1);
-			opacity: 0.92;
-		}
-		50% {
-			transform: scale(1.045);
-			opacity: 1;
-		}
-	}
-
-	@media (prefers-reduced-motion: reduce) {
-		.hero-mark {
-			animation: none;
 		}
 	}
 </style>

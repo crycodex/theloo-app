@@ -1,0 +1,105 @@
+---
+---
+
+<section class="legal-hero atmosphere">
+	<div class="container">
+		<p class="body-muted legal-back">
+			<a href="/">← <span data-i18n="legal.back">Volver al inicio</span></a>
+		</p>
+		<slot name="title" />
+		<p class="body-muted legal-updated">
+			<span data-i18n="legal.updated">Última actualización:</span>
+			<slot name="date" />
+		</p>
+	</div>
+</section>
+
+<section class="section legal-body">
+	<div class="container legal-layout">
+		<slot />
+	</div>
+</section>
+
+<style>
+	.legal-hero {
+		padding-top: 48px;
+		padding-bottom: 24px;
+	}
+
+	.legal-back {
+		margin-bottom: 20px;
+	}
+
+	.legal-back a {
+		color: var(--text-muted);
+		transition: color 0.2s ease;
+	}
+
+	.legal-back a:hover {
+		color: var(--primary);
+	}
+
+	.legal-updated {
+		margin-top: 12px;
+	}
+
+	.legal-body {
+		padding-top: 24px;
+	}
+
+	.legal-layout {
+		max-width: 720px;
+	}
+
+	:global(.legal-article h2) {
+		font-size: 22px;
+		font-weight: 700;
+		letter-spacing: -0.4px;
+		margin: 36px 0 12px;
+	}
+
+	:global(.legal-article h2:first-child) {
+		margin-top: 0;
+	}
+
+	:global(.legal-article p),
+	:global(.legal-article li) {
+		font-size: 16px;
+		font-weight: 500;
+		line-height: 1.6;
+		color: var(--text-muted);
+		margin: 0 0 12px;
+	}
+
+	:global(.legal-article ul) {
+		margin: 0 0 16px;
+		padding-left: 1.25rem;
+	}
+
+	:global(.legal-article li) {
+		margin-bottom: 8px;
+	}
+
+	:global(.legal-article strong) {
+		color: var(--text);
+		font-weight: 700;
+	}
+
+	:global([data-lang-panel]) {
+		display: none !important;
+	}
+
+	:global(html[lang="es"] [data-lang-panel="es"]),
+	:global(html[lang="en"] [data-lang-panel="en"]) {
+		display: contents !important;
+	}
+
+	:global(.legal-article [data-lang-panel]) {
+		display: none !important;
+	}
+
+	:global(html[lang="es"] .legal-article [data-lang-panel="es"]),
+	:global(html[lang="en"] .legal-article [data-lang-panel="en"]) {
+		display: block !important;
+	}
+</style>

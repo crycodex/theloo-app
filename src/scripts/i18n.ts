@@ -41,11 +41,12 @@ export function applyLang(lang: Lang) {
 		});
 	});
 
-	const title = strings[lang]["meta.title"];
-	if (title) document.title = title;
-
-	const desc = document.querySelector('meta[name="description"]');
-	if (desc) desc.setAttribute("content", strings[lang]["meta.description"]);
+	const page = document.body.dataset.page ?? "home";
+	if (page === "home") {
+		document.title = strings[lang]["meta.title"];
+		const desc = document.querySelector('meta[name="description"]');
+		if (desc) desc.setAttribute("content", strings[lang]["meta.description"]);
+	}
 
 	setLangButtons(lang);
 
@@ -54,6 +55,8 @@ export function applyLang(lang: Lang) {
 	} catch {
 		/* ignore */
 	}
+
+	document.dispatchEvent(new CustomEvent("theloop:lang", { detail: { lang } }));
 }
 
 export function initI18n() {

@@ -1,0 +1,228 @@
+---
+import Layout from "../layouts/Layout.astro";
+import Header from "../components/Header.astro";
+import Footer from "../components/Footer.astro";
+import LegalPage from "../components/LegalPage.astro";
+
+const titleEs = "Términos y condiciones | the loop";
+const titleEn = "Terms of Service | the loop";
+const descEs =
+	"Términos de uso de the loop: prácticas de entrevista, IA, contenido del usuario y reglas del servicio.";
+const descEn =
+	"Terms of use for the loop: interview practice, AI features, user content, and service rules.";
+---
+
+<Layout
+	title={titleEs}
+	description={descEs}
+	canonicalPath="/terminos"
+	page="terms"
+	jsonLd={{
+		"@context": "https://schema.org",
+		"@type": "WebPage",
+		name: titleEs,
+		description: descEs,
+		url: "https://theloop.app/terminos",
+		isPartOf: { "@type": "WebSite", name: "the loop", url: "https://theloop.app/" },
+		inLanguage: ["es", "en"],
+	}}
+>
+	<Header />
+	<main>
+		<LegalPage>
+			<h1 class="headline" slot="title">
+				<span data-lang-panel="es">Términos y condiciones</span>
+				<span data-lang-panel="en">Terms of Service</span>
+			</h1>
+			<span slot="date">22 jul 2026</span>
+
+			<article class="legal-article">
+				<div data-lang-panel="es" class="reveal-block">
+					<p>
+						Al usar <strong>the loop</strong> (app o sitio web), aceptas estos Términos.
+						Si no estás de acuerdo, no uses el servicio.
+					</p>
+
+					<h2>1. El servicio</h2>
+					<p>
+						the loop ofrece herramientas para practicar entrevistas de trabajo:
+						entrevistas simuladas por voz, roadmaps, loops, análisis de CV y recaps.
+						El servicio puede evolucionar; podemos añadir, modificar o retirar
+						funciones.
+					</p>
+
+					<h2>2. Cuenta</h2>
+					<p>
+						Eres responsable de la confidencialidad de tu cuenta y de la actividad
+						realizada con ella. Debes proporcionar información veraz y tener capacidad
+						legal para aceptar estos Términos.
+					</p>
+
+					<h2>3. Uso aceptable</h2>
+					<ul>
+						<li>Usa the loop solo para preparación personal de entrevistas.</li>
+						<li>No intentes abusar, interferir o vulnerar la seguridad del servicio.</li>
+						<li>
+							No subas contenido ilegal, ofensivo o que infrinja derechos de terceros.
+						</li>
+						<li>
+							No uses la app para engañar a empleadores o presentar resultados de
+							práctica como credenciales oficiales.
+						</li>
+					</ul>
+
+					<h2>4. Contenido del usuario</h2>
+					<p>
+						Conservas tus derechos sobre el CV y demás contenido que subas. Nos concedes
+						una licencia limitada para alojarlo, procesarlo y mostrártelo con el fin de
+						operar the loop (incluidos proveedores de IA necesarios).
+					</p>
+
+					<h2>5. IA y limitaciones</h2>
+					<p>
+						Las entrevistas, puntuaciones y feedback son herramientas de práctica. No
+						garantizan resultados laborales ni sustituyen consejo profesional legal,
+						médico o de carrera. La IA puede equivocarse; revisa siempre el feedback con
+						criterio propio.
+					</p>
+
+					<h2>6. Propiedad intelectual</h2>
+					<p>
+						the loop, su marca, diseño, textos y software son nuestros o de nuestros
+						licenciantes. No puedes copiar, modificar ni redistribuir el servicio salvo
+						autorización escrita.
+					</p>
+
+					<h2>7. Disponibilidad y cambios</h2>
+					<p>
+						Intentamos mantener el servicio disponible, pero puede haber interrupciones.
+						Podemos actualizar estos Términos; la fecha de actualización aparecerá en
+						esta página. El uso continuado implica aceptación de la versión vigente.
+					</p>
+
+					<h2>8. Limitación de responsabilidad</h2>
+					<p>
+						En la medida permitida por la ley, the loop se ofrece “tal cual”. No
+						somos responsables de daños indirectos, pérdida de oportunidades laborales o
+						decisiones tomadas con base en el feedback de la app.
+					</p>
+
+					<h2>9. Terminación</h2>
+					<p>
+						Puedes dejar de usar el servicio en cualquier momento. Podemos suspender o
+						cerrar cuentas que vulneren estos Términos o pongan en riesgo el servicio.
+					</p>
+
+					<h2>10. Contacto</h2>
+					<p>
+						Consultas legales: <strong>legal@theloop.app</strong>
+					</p>
+				</div>
+
+				<div data-lang-panel="en" class="reveal-block">
+					<p>
+						By using <strong>the loop</strong> (app or website), you agree to these
+						Terms. If you do not agree, do not use the service.
+					</p>
+
+					<h2>1. The service</h2>
+					<p>
+						the loop provides tools to practice job interviews: live voice simulations,
+						roadmaps, loops, resume analysis, and recaps. The service may evolve; we
+						may add, change, or remove features.
+					</p>
+
+					<h2>2. Account</h2>
+					<p>
+						You are responsible for keeping your account confidential and for activity
+						under it. You must provide accurate information and have legal capacity to
+						accept these Terms.
+					</p>
+
+					<h2>3. Acceptable use</h2>
+					<ul>
+						<li>Use the loop only for personal interview preparation.</li>
+						<li>Do not abuse, interfere with, or compromise service security.</li>
+						<li>
+							Do not upload illegal, offensive, or third-party-rights-infringing
+							content.
+						</li>
+						<li>
+							Do not use the app to mislead employers or present practice results as
+							official credentials.
+						</li>
+					</ul>
+
+					<h2>4. User content</h2>
+					<p>
+						You keep rights to resumes and other content you upload. You grant us a
+						limited license to host, process, and display it to operate the loop
+						(including necessary AI providers).
+					</p>
+
+					<h2>5. AI and limitations</h2>
+					<p>
+						Interviews, scores, and feedback are practice tools. They do not guarantee
+						job outcomes and are not legal, medical, or career advice. AI can be wrong;
+						always review feedback with your own judgment.
+					</p>
+
+					<h2>6. Intellectual property</h2>
+					<p>
+						the loop, its brand, design, copy, and software are ours or our licensors’.
+						You may not copy, modify, or redistribute the service without written
+						permission.
+					</p>
+
+					<h2>7. Availability and changes</h2>
+					<p>
+						We aim to keep the service available, but interruptions may occur. We may
+						update these Terms; the update date will appear on this page. Continued use
+						means acceptance of the current version.
+					</p>
+
+					<h2>8. Limitation of liability</h2>
+					<p>
+						To the extent allowed by law, the loop is provided “as is.” We are not
+						liable for indirect damages, lost job opportunities, or decisions made based
+						on in-app feedback.
+					</p>
+
+					<h2>9. Termination</h2>
+					<p>
+						You may stop using the service anytime. We may suspend or close accounts
+						that violate these Terms or put the service at risk.
+					</p>
+
+					<h2>10. Contact</h2>
+					<p>
+						Legal questions: <strong>legal@theloop.app</strong>
+					</p>
+				</div>
+			</article>
+		</LegalPage>
+	</main>
+	<Footer />
+</Layout>
+
+<script is:inline>
+	(function () {
+		var map = {
+			es: {
+				title: "Términos y condiciones | the loop",
+				desc: "Términos de uso de the loop: prácticas de entrevista, IA, contenido del usuario y reglas del servicio.",
+			},
+			en: {
+				title: "Terms of Service | the loop",
+				desc: "Terms of use for the loop: interview practice, AI features, user content, and service rules.",
+			},
+		};
+		document.addEventListener("theloop:lang", function (e) {
+			var lang = e.detail && e.detail.lang;
+			if (!map[lang]) return;
+			document.title = map[lang].title;
+			var meta = document.querySelector('meta[name="description"]');
+			if (meta) meta.setAttribute("content", map[lang].desc);
+		});
+	})();
+</script>

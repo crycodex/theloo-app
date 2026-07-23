@@ -1,14 +1,25 @@
 ---
 import "../styles/global.css";
+import Seo from "../components/Seo.astro";
 
 interface Props {
 	title?: string;
 	description?: string;
+	canonicalPath?: string;
+	page?: "home" | "privacy" | "terms";
+	ogType?: "website" | "article";
+	robots?: string;
+	jsonLd?: Record<string, unknown> | Record<string, unknown>[];
 }
 
 const {
 	title = "the loop — Domina la entrevista, consigue la oportunidad",
 	description = "Practica entrevistas de trabajo en vivo por voz, sigue tu roadmap y mejora con cada loop. Domina la entrevista, consigue la oportunidad.",
+	canonicalPath = "/",
+	page = "home",
+	ogType = "website",
+	robots,
+	jsonLd,
 } = Astro.props;
 ---
 
@@ -18,15 +29,10 @@ const {
 		<meta charset="utf-8" />
 		<meta name="viewport" content="width=device-width, initial-scale=1" />
 		<meta name="generator" content={Astro.generator} />
-		<meta name="description" content={description} />
 		<meta name="theme-color" content="#00BF6F" media="(prefers-color-scheme: light)" />
 		<meta name="theme-color" content="#0A0A0A" media="(prefers-color-scheme: dark)" />
-		<meta property="og:title" content={title} />
-		<meta property="og:description" content={description} />
-		<meta property="og:image" content="/img/icon.png" />
-		<meta property="og:type" content="website" />
-		<meta name="twitter:card" content="summary" />
 		<link rel="icon" type="image/png" href="/img/icon.png" />
+		<link rel="apple-touch-icon" href="/img/icon.png" />
 		<link rel="preconnect" href="https://fonts.googleapis.com" />
 		<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
 		<link
@@ -34,6 +40,14 @@ const {
 			rel="stylesheet"
 		/>
 		<title>{title}</title>
+		<Seo
+			title={title}
+			description={description}
+			canonicalPath={canonicalPath}
+			ogType={ogType}
+			robots={robots}
+			jsonLd={jsonLd}
+		/>
 		<script is:inline>
 			(function () {
 				try {
@@ -41,18 +55,22 @@ const {
 					if (lang === "en" || lang === "es") {
 						document.documentElement.lang = lang;
 					}
+					if (!window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
+						document.documentElement.classList.add("js-motion");
+					}
 				} catch (_) {}
 			})();
 		</script>
 	</head>
-	<body>
+	<body data-page={page}>
+		<div class="grain" aria-hidden="true"></div>
 		<slot />
 		<script>
 			import { initI18n } from "../scripts/i18n";
-			import { initReveal } from "../scripts/reveal";
+			import { initMotion } from "../scripts/motion";
 
 			initI18n();
-			initReveal();
+			initMotion();
 		</script>
 	</body>
 </html>

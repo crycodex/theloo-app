@@ -3,7 +3,7 @@
 
 <section class="section final-cta atmosphere" id="get-started">
 	<div class="container">
-		<div class="cta-panel reveal">
+		<div class="cta-panel">
 			<div class="cta-mark" aria-hidden="true">
 				<img src="/img/icon.png" alt="" width="120" height="120" />
 			</div>
@@ -67,7 +67,6 @@
 		height: 100%;
 		object-fit: cover;
 		mix-blend-mode: var(--mark-blend);
-		animation: cta-breathe 5s ease-in-out infinite;
 	}
 
 	.cta-body {
@@ -88,23 +87,5 @@
 		flex-wrap: wrap;
 		justify-content: center;
 		gap: 10px;
-	}
-
-	@keyframes cta-breathe {
-		0%,
-		100% {
-			transform: scale(1);
-			opacity: 0.9;
-		}
-		50% {
-			transform: scale(1.06);
-			opacity: 1;
-		}
-	}
-
-	@media (prefers-reduced-motion: reduce) {
-		.cta-mark img {
-			animation: none;
-		}
 	}
 </style>

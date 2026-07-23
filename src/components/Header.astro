@@ -3,7 +3,7 @@
 
 <header class="site-header">
 	<div class="container header-inner">
-		<a href="#top" class="brand" aria-label="the loop">
+		<a href="/" class="brand" aria-label="the loop">
 			<span class="brand-mark" aria-hidden="true">
 				<img src="/img/icon.png" alt="" width="28" height="28" />
 			</span>
@@ -19,7 +19,7 @@
 					EN
 				</button>
 			</div>
-			<a href="#download" class="btn btn-primary header-cta" data-i18n="nav.start">Empezar</a>
+			<a href="/#download" class="btn btn-primary header-cta" data-i18n="nav.start">Empezar</a>
 		</div>
 	</div>
 </header>
@@ -31,8 +31,17 @@
 		z-index: 50;
 		backdrop-filter: blur(12px);
 		-webkit-backdrop-filter: blur(12px);
-		background-color: color-mix(in srgb, var(--surface) 85%, transparent);
-		border-bottom: 1px solid var(--border);
+		background-color: color-mix(in srgb, var(--surface) 78%, transparent);
+		border-bottom: 1px solid transparent;
+		transition:
+			border-color 0.25s ease,
+			background-color 0.25s ease,
+			box-shadow 0.25s ease;
+	}
+
+	.site-header.is-scrolled {
+		border-bottom-color: var(--border);
+		background-color: color-mix(in srgb, var(--surface) 92%, transparent);
 	}
 
 	.header-inner {
