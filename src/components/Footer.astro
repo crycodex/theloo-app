@@ -1,0 +1,72 @@
+---
+const year = new Date().getFullYear();
+---
+
+<footer class="site-footer">
+	<div class="container footer-inner">
+		<a href="#top" class="footer-brand">the loop</a>
+		<nav class="footer-nav" aria-label="Footer">
+			<a href="#" data-i18n="footer.privacy">Privacidad</a>
+			<a href="#" data-i18n="footer.terms">Términos</a>
+		</nav>
+		<p class="body-muted footer-copy">
+			<span>{year} · </span>
+			<span data-i18n="footer.rights">© the loop. Todos los derechos reservados.</span>
+		</p>
+	</div>
+</footer>
+
+<style>
+	.site-footer {
+		border-top: 1px solid var(--border);
+		padding-block: 40px 56px;
+	}
+
+	.footer-inner {
+		display: flex;
+		flex-direction: column;
+		align-items: flex-start;
+		gap: 20px;
+	}
+
+	.footer-brand {
+		font-size: 18px;
+		font-weight: 700;
+		letter-spacing: -0.4px;
+		text-transform: lowercase;
+	}
+
+	.footer-nav {
+		display: flex;
+		gap: 20px;
+	}
+
+	.footer-nav a {
+		font-size: 14px;
+		font-weight: 500;
+		color: var(--text-muted);
+		transition: color 0.2s ease;
+	}
+
+	.footer-nav a:hover {
+		color: var(--primary);
+	}
+
+	.footer-copy {
+		display: flex;
+		flex-wrap: wrap;
+		gap: 4px;
+	}
+
+	@media (min-width: 768px) {
+		.footer-inner {
+			flex-direction: row;
+			align-items: center;
+			justify-content: space-between;
+		}
+
+		.footer-copy {
+			order: 3;
+		}
+	}
+</style>

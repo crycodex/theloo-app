@@ -1,0 +1,58 @@
+---
+import "../styles/global.css";
+
+interface Props {
+	title?: string;
+	description?: string;
+}
+
+const {
+	title = "the loop — Domina la entrevista, consigue la oportunidad",
+	description = "Practica entrevistas de trabajo en vivo por voz, sigue tu roadmap y mejora con cada loop. Domina la entrevista, consigue la oportunidad.",
+} = Astro.props;
+---
+
+<!doctype html>
+<html lang="es">
+	<head>
+		<meta charset="utf-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1" />
+		<meta name="generator" content={Astro.generator} />
+		<meta name="description" content={description} />
+		<meta name="theme-color" content="#00BF6F" media="(prefers-color-scheme: light)" />
+		<meta name="theme-color" content="#0A0A0A" media="(prefers-color-scheme: dark)" />
+		<meta property="og:title" content={title} />
+		<meta property="og:description" content={description} />
+		<meta property="og:image" content="/img/icon.png" />
+		<meta property="og:type" content="website" />
+		<meta name="twitter:card" content="summary" />
+		<link rel="icon" type="image/png" href="/img/icon.png" />
+		<link rel="preconnect" href="https://fonts.googleapis.com" />
+		<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+		<link
+			href="https://fonts.googleapis.com/css2?family=Inter:wght@500;600;700&display=swap"
+			rel="stylesheet"
+		/>
+		<title>{title}</title>
+		<script is:inline>
+			(function () {
+				try {
+					var lang = localStorage.getItem("theloop-lang");
+					if (lang === "en" || lang === "es") {
+						document.documentElement.lang = lang;
+					}
+				} catch (_) {}
+			})();
+		</script>
+	</head>
+	<body>
+		<slot />
+		<script>
+			import { initI18n } from "../scripts/i18n";
+			import { initReveal } from "../scripts/reveal";
+
+			initI18n();
+			initReveal();
+		</script>
+	</body>
+</html>

@@ -1,0 +1,128 @@
+---
+const steps = [1, 2, 3, 4, 5] as const;
+
+const defaults = {
+	1: { title: "Elige tu objetivo", body: "Define el tipo de rol y empresa hacia el que apuntas." },
+	2: { title: "Sigue tu roadmap", body: "Lecciones y quizzes pensados para tu camino." },
+	3: { title: "Practica en loops", body: "Rutas cortas para medir cómo avanzas." },
+	4: { title: "Entrevista en vivo", body: "Habla. Escucha. Responde bajo presión real." },
+	5: { title: "Recibe tu recap", body: "Nivel, fortalezas y qué mejorar mañana." },
+} as const;
+---
+
+<section class="section how" id="how">
+	<div class="container">
+		<div class="section-intro reveal">
+			<span class="section-label" data-i18n="how.label">Cómo funciona</span>
+			<h2 class="headline" data-i18n="how.title">Cinco pasos. Un camino claro.</h2>
+			<p class="body" data-i18n="how.sub">Sin ruido. Solo práctica con dirección.</p>
+		</div>
+
+		<ol class="steps">
+			{
+				steps.map((n) => (
+					<li class="step reveal">
+						<div class="step-index" aria-hidden="true">
+							<span>{n}</span>
+						</div>
+						<div class="step-body">
+							<h3 class="title" data-i18n={`how.step${n}.title`}>
+								{defaults[n].title}
+							</h3>
+							<p class="body-muted" data-i18n={`how.step${n}.body`}>
+								{defaults[n].body}
+							</p>
+						</div>
+					</li>
+				))
+			}
+		</ol>
+	</div>
+</section>
+
+<style>
+	.steps {
+		list-style: none;
+		margin: 0;
+		padding: 0;
+		display: grid;
+		gap: 0;
+		position: relative;
+	}
+
+	.step {
+		display: grid;
+		grid-template-columns: 48px 1fr;
+		gap: 16px;
+		align-items: start;
+		padding-block: 20px;
+		position: relative;
+	}
+
+	.step:not(:last-child)::before {
+		content: "";
+		position: absolute;
+		left: 23px;
+		top: 56px;
+		bottom: 0;
+		width: 2px;
+		background: var(--step-line);
+	}
+
+	.step-index {
+		width: 48px;
+		height: 48px;
+		border-radius: 16px;
+		display: grid;
+		place-items: center;
+		background: var(--primary-soft);
+		border: 1px solid var(--border);
+		color: var(--primary);
+		font-weight: 700;
+		font-size: 16px;
+		position: relative;
+		z-index: 1;
+	}
+
+	.step-body {
+		padding-top: 4px;
+		display: flex;
+		flex-direction: column;
+		gap: 6px;
+	}
+
+	.step-body .title {
+		font-size: 18px;
+	}
+
+	@media (min-width: 900px) {
+		.steps {
+			grid-template-columns: repeat(5, 1fr);
+			gap: 16px;
+		}
+
+		.step {
+			grid-template-columns: 1fr;
+			padding-block: 0;
+			gap: 16px;
+		}
+
+		.step:not(:last-child)::before {
+			left: calc(50% + 28px);
+			right: -16px;
+			top: 24px;
+			bottom: auto;
+			width: auto;
+			height: 2px;
+		}
+
+		.step-index {
+			margin-inline: auto;
+		}
+
+		.step-body {
+			text-align: center;
+			padding-top: 0;
+		}
+	}
+</style>

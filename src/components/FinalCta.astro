@@ -1,0 +1,110 @@
+---
+---
+
+<section class="section final-cta atmosphere" id="get-started">
+	<div class="container">
+		<div class="cta-panel reveal">
+			<div class="cta-mark" aria-hidden="true">
+				<img src="/img/icon.png" alt="" width="120" height="120" />
+			</div>
+			<h2 class="headline" data-i18n="cta.title">Listo para tu primer loop?</h2>
+			<p class="body cta-body" data-i18n="cta.body">
+				Empieza hoy. Practica en voz. Mejora con cada recap.
+			</p>
+			<div class="cta-actions">
+				<a href="#download" class="btn btn-primary" data-i18n="cta.button">Empezar</a>
+				<div class="store-row">
+					<a href="#" class="btn btn-ghost btn-store">
+						<span data-i18n="hero.storeApple">App Store</span>
+					</a>
+					<a href="#" class="btn btn-ghost btn-store">
+						<span data-i18n="hero.storeGoogle">Google Play</span>
+					</a>
+				</div>
+			</div>
+		</div>
+	</div>
+</section>
+
+<style>
+	.final-cta {
+		padding-top: 40px;
+	}
+
+	.cta-panel {
+		text-align: center;
+		background: var(--surface-elevated);
+		border: 1px solid var(--border);
+		border-radius: var(--card-radius);
+		padding: 48px 24px;
+		display: flex;
+		flex-direction: column;
+		align-items: center;
+		gap: 14px;
+		background-image: radial-gradient(
+			ellipse 70% 60% at 50% 0%,
+			var(--primary-soft),
+			var(--surface-elevated) 65%
+		);
+	}
+
+	@media (min-width: 768px) {
+		.cta-panel {
+			padding: 64px 48px;
+		}
+	}
+
+	.cta-mark {
+		width: 88px;
+		height: 88px;
+		border-radius: 50%;
+		overflow: hidden;
+		margin-bottom: 8px;
+	}
+
+	.cta-mark img {
+		width: 100%;
+		height: 100%;
+		object-fit: cover;
+		mix-blend-mode: var(--mark-blend);
+		animation: cta-breathe 5s ease-in-out infinite;
+	}
+
+	.cta-body {
+		color: var(--text-muted);
+		max-width: 36ch;
+	}
+
+	.cta-actions {
+		display: flex;
+		flex-direction: column;
+		align-items: center;
+		gap: 12px;
+		margin-top: 12px;
+	}
+
+	.store-row {
+		display: flex;
+		flex-wrap: wrap;
+		justify-content: center;
+		gap: 10px;
+	}
+
+	@keyframes cta-breathe {
+		0%,
+		100% {
+			transform: scale(1);
+			opacity: 0.9;
+		}
+		50% {
+			transform: scale(1.06);
+			opacity: 1;
+		}
+	}
+
+	@media (prefers-reduced-motion: reduce) {
+		.cta-mark img {
+			animation: none;
+		}
+	}
+</style>

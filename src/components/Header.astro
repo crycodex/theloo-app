@@ -1,0 +1,118 @@
+---
+---
+
+<header class="site-header">
+	<div class="container header-inner">
+		<a href="#top" class="brand" aria-label="the loop">
+			<span class="brand-mark" aria-hidden="true">
+				<img src="/img/icon.png" alt="" width="28" height="28" />
+			</span>
+			<span class="brand-name">the loop</span>
+		</a>
+
+		<div class="header-actions">
+			<div class="lang-toggle" role="group" aria-label="Language">
+				<button type="button" class="lang-btn is-active" data-lang-btn="es" aria-pressed="true">
+					ES
+				</button>
+				<button type="button" class="lang-btn" data-lang-btn="en" aria-pressed="false">
+					EN
+				</button>
+			</div>
+			<a href="#download" class="btn btn-primary header-cta" data-i18n="nav.start">Empezar</a>
+		</div>
+	</div>
+</header>
+
+<style>
+	.site-header {
+		position: sticky;
+		top: 0;
+		z-index: 50;
+		backdrop-filter: blur(12px);
+		-webkit-backdrop-filter: blur(12px);
+		background-color: color-mix(in srgb, var(--surface) 85%, transparent);
+		border-bottom: 1px solid var(--border);
+	}
+
+	.header-inner {
+		display: flex;
+		align-items: center;
+		justify-content: space-between;
+		height: 64px;
+		gap: 16px;
+	}
+
+	.brand {
+		display: inline-flex;
+		align-items: center;
+		gap: 10px;
+	}
+
+	.brand-mark {
+		width: 28px;
+		height: 28px;
+		border-radius: 50%;
+		overflow: hidden;
+		flex-shrink: 0;
+	}
+
+	.brand-mark img {
+		width: 100%;
+		height: 100%;
+		object-fit: cover;
+		mix-blend-mode: var(--mark-blend);
+	}
+
+	.brand-name {
+		font-size: 18px;
+		font-weight: 700;
+		letter-spacing: -0.4px;
+		text-transform: lowercase;
+	}
+
+	.header-actions {
+		display: flex;
+		align-items: center;
+		gap: 12px;
+	}
+
+	.lang-toggle {
+		display: inline-flex;
+		align-items: center;
+		padding: 3px;
+		border-radius: 12px;
+		border: 1px solid var(--border);
+		background-color: var(--surface-elevated);
+	}
+
+	.lang-btn {
+		min-width: 40px;
+		height: 32px;
+		padding-inline: 10px;
+		border-radius: 9px;
+		font-size: 13px;
+		font-weight: 700;
+		color: var(--text-muted);
+		transition:
+			background-color 0.2s ease,
+			color 0.2s ease;
+	}
+
+	.lang-btn.is-active {
+		background-color: var(--primary-soft);
+		color: var(--primary);
+	}
+
+	.header-cta {
+		height: 40px;
+		padding-inline: 18px;
+		font-size: 14px;
+	}
+
+	@media (max-width: 480px) {
+		.header-cta {
+			display: none;
+		}
+	}
+</style>

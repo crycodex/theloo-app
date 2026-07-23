@@ -1,0 +1,85 @@
+---
+---
+
+<section class="section social" id="why">
+	<div class="container">
+		<div class="section-intro reveal">
+			<span class="section-label" data-i18n="social.label">Por qué the loop</span>
+			<h2 class="headline" data-i18n="social.title">
+				Prepárate como entrenas: con repetición y feedback.
+			</h2>
+			<p class="body" data-i18n="social.sub">
+				No es un banco de preguntas. Es práctica viva, calmada y medible — Headspace, pero
+				para entrevistas.
+			</p>
+		</div>
+
+		<div class="social-grid">
+			<article class="card social-card reveal accent-soft">
+				<p class="body quote" data-i18n="social.card1.quote">
+					Listo para sostener una entrevista conductual exigente, con oportunidad de
+					profundizar resultados.
+				</p>
+				<p class="body-muted" data-i18n="social.card1.meta">Ejemplo de feedback de nivel</p>
+			</article>
+
+			<article class="card social-card reveal accent-green">
+				<p class="body quote" data-i18n="social.card2.quote">
+					Tu progreso vive aquí. Completa tu primer loop.
+				</p>
+				<p class="body-muted" data-i18n="social.card2.meta">Desde la app</p>
+			</article>
+
+			<article class="card social-card reveal accent-amber">
+				<p class="body quote" data-i18n="social.card3.quote">
+					Testimonios reales — próximamente.
+				</p>
+				<p class="body-muted" data-i18n="social.card3.meta">Próximamente</p>
+			</article>
+		</div>
+	</div>
+</section>
+
+<style>
+	.social-grid {
+		display: grid;
+		gap: 16px;
+		grid-template-columns: 1fr;
+	}
+
+	@media (min-width: 768px) {
+		.social-grid {
+			grid-template-columns: repeat(3, 1fr);
+		}
+	}
+
+	.social-card {
+		display: flex;
+		flex-direction: column;
+		justify-content: space-between;
+		gap: 24px;
+		min-height: 200px;
+	}
+
+	.quote {
+		font-size: 16px;
+		line-height: 1.45;
+		letter-spacing: -0.2px;
+	}
+
+	.accent-soft {
+		background-image: linear-gradient(
+			160deg,
+			var(--primary-soft),
+			var(--surface-elevated) 60%
+		);
+	}
+
+	.accent-green {
+		background-image: linear-gradient(160deg, var(--light-green), var(--surface-elevated) 60%);
+	}
+
+	.accent-amber {
+		background-image: linear-gradient(160deg, var(--amber), var(--surface-elevated) 60%);
+	}
+</style>
